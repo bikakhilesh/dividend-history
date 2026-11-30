@@ -1,4 +1,5 @@
 Symbol,Company,Bonus (%),Cash (%),Total (%),Announcement Date,Book Closure Date,Distribution Date,Bonus Listing Date,Fiscal Year
+DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10.00,5.00,15.00,2026-11-30,,,,2082/2083
 BGWT,Bhagawati Hydropower Development Company Limited,12.00,0.6316,12.6316,2026-11-29,2026-12-11,,,2082/2083
 MNBBL,Muktinath Bikas Bank Limited,,7.25,7.25,2026-11-27,,,,2082/2083
 MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,9.5,0.5,10.00,2026-11-27,,,,2082/2083
@@ -21,7 +22,7 @@ RSDC,RSDC Laghubitta Bittiya Sanstha Limited,,9.4,9.4,2026-11-02,2026-12-04,,,20
 HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),4.75,0.25,5.00,2026-11-02,2026-12-09,,,2082/2083
 MAKAR,Makar Jitumaya Suri Hydropower Company Limited,13.00,0.6842,13.6842,2026-11-02,,,,2082/2083
 UNL,Unilever Nepal Limited,,"1,540.00","1,540.00",2026-11-02,2026-11-25 [Closed],,,2082/2083
-LSL,Laxmi Sunrise Bank Limited,5.00,0.26,5.26,2026-10-29,2026-11-30,,,2082/2083
+LSL,Laxmi Sunrise Bank Limited,5.00,0.26,5.26,2026-10-29,2026-11-30 [Closed],,,2082/2083
 SCB,Standard Chartered Bank Nepal Limited,,16.00,16.00,2026-10-27,2026-11-26 [Closed],,,2082/2083
 VLUCL,Vision Lumbini Urja Company Limited,,3.6842,3.6842,2026-10-17,2026-11-02 [Closed],,,2082/2083
 MEDICARE,Medicare Hospital Limited,,31.5789,31.5789,2026-10-17,2026-10-25 [Closed],,,2082/2083
