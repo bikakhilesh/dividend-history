@@ -1,4 +1,5 @@
 Symbol,Company,Bonus (%),Cash (%),Total (%),Announcement Date,Book Closure Date,Distribution Date,Bonus Listing Date,Fiscal Year
+RURU,Ru Ru Jalbidhyut Pariyojana Limited,10.00,0.526,10.526,2026-12-02,2026-12-29,,,2082/2083
 DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,10.00,5.00,15.00,2026-11-30,,,,2082/2083
 BGWT,Bhagawati Hydropower Development Company Limited,12.00,0.6316,12.6316,2026-11-29,2026-12-11,,,2082/2083
 MNBBL,Muktinath Bikas Bank Limited,,7.25,7.25,2026-11-27,,,,2082/2083
@@ -14,7 +15,7 @@ SARBTM,Sarbottam Cement Limited,6.00,15.00,21.00,2026-11-17,2026-12-04,,,2082/20
 SHPC,Sanima Mai Hydropower Limited,10.00,5.00,15.00,2026-11-17,,,,2082/2083
 NHDL,Nepal Hydro Developer Limited,10.00,0.53,10.53,2026-11-17,,,,2082/2083
 SMH,Supermai Hydropower  Limited,14.00,4.421,18.421,2026-11-13,,,,2082/2083
-SBI,Nepal SBI Bank Limited,3.4,4.85,8.25,2026-11-13,2026-12-03,,,2082/2083
+SBI,Nepal SBI Bank Limited,3.4,4.85,8.25,2026-11-13,2026-12-03 [Closed],,,2082/2083
 MLBL,Mahalaxmi Bikas Bank Limited,3.7,3.78,7.48,2026-11-06,,,,2082/2083
 CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,11.9631,13.0369,25.00,2026-11-05,2026-12-08,,,2082/2083
 API,Api Power Company Limited,5.00,0.2632,5.2632,2026-11-05,2026-11-24 [Closed],,,2082/2083
@@ -42,7 +43,7 @@ KBSH,Kutheli Bukhari Small Hydropower Limited,18.00,0.9474,18.9474,2026-10-08,,,
 SIKLES,Sikles Hydropower Limited,12.706,0.669,13.375,2026-10-06,2026-12-04,,,2082/2083
 RLEL,Ridge Line Energy Limited,,10.53,10.53,2026-10-01,2026-10-09 [Closed],,,2082/2083
 GILB,Global IME Laghubitta Bittiya Sanstha Limited,6.00,3.5,9.5,2026-09-29,2026-11-27 [Closed],,,2082/2083
-MDB,Miteri Development Bank Limited,5.00,6.00,11.00,2026-09-28,2026-12-02,,,2082/2083
+MDB,Miteri Development Bank Limited,5.00,6.00,11.00,2026-09-28,2026-12-02 [Closed],,,2082/2083
 NCHL,Nepal Clearing House Limited,15.00,0.7895,15.7895,2026-09-28,,,,2082/2083
 TAMOR,Sanima Middle Tamor Hydropower Limited,,5.263,5.263,2026-09-24,2026-10-05 [Closed],,,2082/2083
 CPPL,Champawati Hydropower Limited,4.00,16.00,20.00,2026-09-23,,,,2082/2083
@@ -69,7 +70,7 @@ MBLPNP,8.25% Machhapuchchhre Perpetual Non-cumulative Preference Share,,8.25,8.2
 TEAM,Team Ventures Limited,3.00,2.00,5.00,2026-09-14,,,,2082/2083
 C30MF,Citizens Super 30 Mutual Fund,,5.25,5.25,2026-09-13,2026-09-24 [Closed],,,2082/2083
 CBIL,Citizens Capital Ltd. (Former CBIL Capital ),,13.00,13.00,2026-09-13,2026-09-24 [Closed],,,2082/2083
-UMRH,United Idi-Mardi and R.B. Hydropower Limited,5.00,0.2632,5.2632,2026-09-11,2026-12-02,,,2082/2083
+UMRH,United Idi-Mardi and R.B. Hydropower Limited,5.00,0.2632,5.2632,2026-09-11,2026-12-02 [Closed],,,2082/2083
 ASICL,Asian Concreto Limited,,7.5,7.5,2026-09-11,,,,2082/2083
 SIDCL,Siddhartha Capital Limited,,30.00,30.00,2026-09-11,,,,2082/2083
 MBL,Machhapuchchhre Bank Limited,3.00,3.00,6.00,2026-09-11,2026-09-28 [Closed],,,2082/2083
