@@ -1,14 +1,15 @@
 Symbol,Company,Bonus (%),Cash (%),Total (%),Announcement Date,Book Closure Date,Distribution Date,Bonus Listing Date,Fiscal Year
+NLIC,Nepal Life Insurance Company Limited,10.00,0.53,10.53,2026-12-31,,,,2082/2083
 NBL,Nepal Bank Limited,2.00,4.7,6.7,2026-12-29,2027-01-05,,,2082/2083
 NLICL,National Life Insurance Company Limited,14.00,0.7368,14.7368,2026-12-28,2027-01-03,,,2082/2083
 NIL,Neco Insurance Limited,2.00,10.63,12.63,2026-12-25,2027-01-07,,,2082/2083
-USHEC,Upper Solu Hydro Electric Company Limited,15.00,0.7894,15.7894,2026-12-23,2026-12-31,,,2082/2083
+USHEC,Upper Solu Hydro Electric Company Limited,15.00,0.7894,15.7894,2026-12-23,2026-12-31 [Closed],,,2082/2083
 SRLI,Sanima Reliance Life Insurance Limited,,8.8412,8.8412,2026-12-23,2027-01-01,,,2082/2083
 RIDI,Ridi Power Company Limited,2.00,0.1053,2.1053,2026-12-23,2027-01-01,,,2082/2083
 CDS,CDS & Clearing Limited,,100.00,100.00,2026-12-23,,,,2082/2083
 NEPSE,Nepal Stock Exchange Limited,,75.00,75.00,2026-12-23,,,,2082/2083
 PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,3.00,3.00,6.00,2026-12-23,,,,2082/2083
-ILI,IME Life Insurance Company Limited,,10.00,10.00,2026-12-23,,,,2082/2083
+ILI,IME Life Insurance Company Limited,,10.00,10.00,2026-12-23,2027-01-01,,,2082/2083
 SNLI,Sun Nepal Life Insurance Company Limited,,10.5,10.5,2026-12-23,2027-01-03,,,2082/2083
 CLI,Citizen Life Insurance Company Limited,3.00,8.5789,11.5789,2026-12-23,,,,2082/2083
 ADBL,Agricultural Development Bank Limited,,5.00,5.00,2026-12-23,,,,2082/2083
@@ -22,7 +23,7 @@ RFPL,River Falls Power Limited,10.00,0.53,10.53,2026-12-21,,,,2082/2083
 NHAEL,Nepal Hydro and Electric Limited,10.00,5.00,15.00,2026-12-21,,,,2082/2083
 SYPNL,SY Panel Nepal Limited,8.00,0.422,8.422,2026-12-20,2027-01-02,,,2082/2083
 LBBL,Lumbini Bikas Bank Limited,4.00,6.00,10.00,2026-12-18,2027-01-01,,,2082/2083
-MEPDL,Mount Everest Power Development Limited,,7.00,7.00,2026-12-17,2026-12-31,,,2082/2083
+MEPDL,Mount Everest Power Development Limited,,7.00,7.00,2026-12-17,2026-12-31 [Closed],,,2082/2083
 EDBL,Excel Development Bank Limited,,8.5,8.5,2026-12-17,2027-01-01,,,2082/2083
 NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,,3.15,3.15,2026-12-16,2027-01-07,,,2082/2083
 ALBSL,Asha Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-12-16,2027-01-04,,,2082/2083
@@ -38,7 +39,7 @@ MPFL,Multipurpose Finance Company Limited,,6.5,6.5,2026-12-10,2027-01-06,,,2082/
 SHIVM,Shivam Cements Limited,12.00,0.632,12.632,2026-12-09,2026-12-22 [Closed],,,2082/2083
 SIFC,Shree Investment Finance Company Limited,,4.00,4.00,2026-12-08,2026-12-29 [Closed],,,2082/2083
 GVL,Green Ventures Limited,20.00,1.0526,21.0526,2026-12-08,2026-12-15 [Closed],,,2082/2083
-SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-12-07,2026-12-31,,,2082/2083
+SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-12-07,2026-12-31 [Closed],,,2082/2083
 HDL,Himalayan Distillery Limited,20.00,5.00,25.00,2026-12-07,2027-01-05,,,2082/2083
 BPCL,Butwal Power Company Limited,,9.00,9.00,2026-12-07,2026-12-21 [Closed],,,2082/2083
 RURU,Ru Ru Jalbidhyut Pariyojana Limited,10.00,0.526,10.526,2026-12-02,2026-12-29 [Closed],,,2082/2083
@@ -49,7 +50,7 @@ MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,9.5,0.5,10.00,2026-11-27,2026-1
 NMBCAP,NMB Capital Limited,,20.00,20.00,2026-11-27,,,,2082/2083
 SHL,Soaltee Hotel Limited,20.00,16.8421,36.8421,2026-11-24,2026-12-16 [Closed],,,2082/2083
 MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,9.5,0.5,10.00,2026-11-23,2026-12-18 [Closed],,,2082/2083
-SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-11-23,2026-12-31,,,2082/2083
+SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-11-23,2026-12-31 [Closed],,,2082/2083
 LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,4.75,0.25,5.00,2026-11-20,2026-12-21 [Closed],,,2082/2083
 SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,4.00,0.2105,4.2105,2026-11-19,2027-01-06,,,2082/2083
 SONA,Sonapur Minerals and Oil Limited,,5.263,5.263,2026-11-18,2026-11-26 [Closed],,,2082/2083
